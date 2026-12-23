@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "993033186331",
+    "project_id": "recipe-finder-4291d",
+    "storage_bucket": "recipe-finder-4291d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993033186331:android:f77dcaa0670556b0e6dcbe",
+        "android_client_info": {
+          "package_name": "iq.edu.nahrain.recipe_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxvAQ60BSoQhr7JRLtLjCJ9es6XvDOXhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
